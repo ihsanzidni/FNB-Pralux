@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dokumen Presentasi Solusi ESB untuk Industri F&amp;B</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 18mm 16mm 18mm 16mm;
+      }
+
+      :root {
+        color-scheme: light;
+        --text: #18212f;
+        --muted: #556173;
+        --border: #d7dde5;
+        --soft: #f4f7fb;
+        --accent: #0f5d89;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        background: white;
+        line-height: 1.55;
+        font-size: 11pt;
+      }
+
+      main {
+        width: 100%;
+      }
+
+      h1, h2, h3, h4 {
+        line-height: 1.2;
+        margin: 0 0 12px;
+        color: #0f1722;
+      }
+
+      h1 {
+        font-size: 22pt;
+        margin-bottom: 18px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--accent);
+      }
+
+      h2 {
+        font-size: 15pt;
+        margin-top: 24px;
+        padding: 6px 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      h3 {
+        font-size: 12.5pt;
+        margin-top: 18px;
+      }
+
+      h4 {
+        font-size: 11.5pt;
+        margin-top: 14px;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul, ol {
+        margin: 0 0 12px 20px;
+        padding: 0;
+      }
+
+      li {
+        margin: 0 0 6px;
+      }
+
+      strong {
+        color: #111827;
+      }
+
+      code {
+        font-family: "Consolas", "Courier New", monospace;
+        font-size: 0.92em;
+        background: var(--soft);
+        padding: 2px 6px;
+        border-radius: 4px;
+      }
+
+      pre {
+        background: #111827;
+        color: #f9fafb;
+        padding: 14px 16px;
+        border-radius: 10px;
+        overflow: auto;
+        margin: 0 0 14px;
+      }
+
+      pre code {
+        background: transparent;
+        color: inherit;
+        padding: 0;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 10px 0 16px;
+        font-size: 10.5pt;
+      }
+
+      th, td {
+        border: 1px solid var(--border);
+        padding: 8px 10px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        background: var(--soft);
+        color: #0f1722;
+      }
+
+      blockquote {
+        margin: 0 0 14px;
+        padding: 8px 14px;
+        border-left: 4px solid var(--accent);
+        background: #f8fbfe;
+        color: var(--muted);
+      }
+
+      hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 20px 0;
+      }
+
+      .markdown-body > :first-child {
+        margin-top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="markdown-body">
+      <h1>Dokumen Presentasi Solusi ESB untuk Industri F&amp;B</h1>
+<h2>1. Ringkasan Eksekutif</h2>
+<p>Industri food and beverage saat ini menghadapi tantangan operasional yang semakin kompleks. Pertumbuhan channel penjualan, kebutuhan kontrol stok yang lebih akurat, dan tuntutan laporan bisnis yang cepat membuat banyak bisnis F&amp;B tidak lagi cukup hanya mengandalkan sistem kasir biasa.</p>
+<p>Solusi <code>ESB untuk F&amp;B</code> hadir sebagai platform operasional terintegrasi yang menghubungkan proses penjualan, produksi, inventory, pembayaran, hingga pelaporan bisnis dalam satu ekosistem. Dengan pendekatan ini, perusahaan dapat meningkatkan efisiensi operasional, meminimalkan human error, dan mempercepat pengambilan keputusan berbasis data.</p>
+<p>Dokumen ini memberikan gambaran umum mengenai konsep ESB untuk F&amp;B, alur kerja operasional, manfaat bisnis, serta ruang lingkup implementasi yang dapat ditawarkan kepada customer.</p>
+<h2>2. Latar Belakang Bisnis</h2>
+<p>Banyak bisnis F&amp;B mengalami kendala yang serupa ketika skala operasional mulai berkembang, antara lain:</p>
+<ul>
+<li>Order masuk dari banyak channel, namun tidak terkonsolidasi dalam satu sistem.</li>
+<li>Tim operasional harus berpindah-pindah aplikasi untuk memproses order.</li>
+<li>Monitoring status pesanan ke dapur atau bar masih manual.</li>
+<li>Stok bahan baku sering tidak sinkron dengan penjualan aktual.</li>
+<li>Laporan penjualan dan performa outlet tidak tersedia secara real-time.</li>
+<li>Kontrol antar outlet menjadi lebih sulit ketika bisnis mulai berkembang.</li>
+</ul>
+<p>Kondisi ini dapat berdampak langsung pada kualitas layanan, akurasi data, efisiensi operasional, dan profitabilitas bisnis.</p>
+<h2>3. Definisi Solusi</h2>
+<p><code>ESB untuk F&amp;B</code> adalah sistem operasional bisnis yang dirancang untuk mengintegrasikan seluruh proses utama dalam bisnis food and beverage, mulai dari penerimaan order hingga pelaporan manajemen.</p>
+<p>Solusi ini umumnya mencakup:</p>
+<ul>
+<li><code>Point of Sale (POS)</code> untuk transaksi kasir.</li>
+<li><code>Order Management</code> untuk konsolidasi order dari berbagai channel.</li>
+<li><code>Kitchen / Bar Routing</code> untuk distribusi pesanan ke station terkait.</li>
+<li><code>Inventory Management</code> untuk kontrol bahan baku dan stok.</li>
+<li><code>Customer Management</code> untuk loyalty, member, dan promosi.</li>
+<li><code>Reporting Dashboard</code> untuk analitik penjualan dan operasional.</li>
+</ul>
+<p>Dengan kata lain, ESB bukan hanya alat transaksi, tetapi sistem yang menjadi pusat kendali operasional F&amp;B secara end-to-end.</p>
+<h2>4. Tujuan Implementasi</h2>
+<p>Implementasi ESB pada bisnis F&amp;B bertujuan untuk:</p>
+<ul>
+<li>Menyatukan seluruh channel order ke dalam satu sistem.</li>
+<li>Mempercepat proses layanan dari order hingga penyajian.</li>
+<li>Meningkatkan akurasi transaksi dan pengelolaan stok.</li>
+<li>Menyediakan data operasional dan penjualan secara real-time.</li>
+<li>Mempermudah pengawasan outlet tunggal maupun multi-outlet.</li>
+<li>Mendukung pengambilan keputusan bisnis yang lebih cepat dan tepat.</li>
+</ul>
+<h2>5. Simulasi Alur Operasional</h2>
+<p>Berikut adalah contoh alur operasional sederhana pada sebuah coffee shop atau restoran yang menggunakan ESB.</p>
+<h3>Skenario</h3>
+<p>Seorang customer melakukan pemesanan:</p>
+<ul>
+<li>2 Iced Latte</li>
+<li>1 Croissant</li>
+<li>1 Pasta Carbonara</li>
+</ul>
+<p>Order dilakukan melalui channel <code>dine-in</code> pada meja <code>A12</code>.</p>
+<h3>Alur Proses</h3>
+<h4>5.1 Order Diterima</h4>
+<p>Order diinput melalui POS atau perangkat waiter dan langsung masuk ke sistem ESB. Informasi yang tercatat meliputi:</p>
+<ul>
+<li>Nomor order</li>
+<li>Channel transaksi</li>
+<li>Meja atau outlet</li>
+<li>Item pesanan</li>
+<li>Jumlah item</li>
+<li>Harga</li>
+<li>Waktu transaksi</li>
+<li>Staff yang melayani</li>
+</ul>
+<h4>5.2 Validasi Sistem</h4>
+<p>Setelah order diterima, sistem memvalidasi beberapa komponen secara otomatis:</p>
+<ul>
+<li>Ketersediaan menu</li>
+<li>Harga yang berlaku</li>
+<li>Promo atau diskon aktif</li>
+<li>Pajak dan service charge</li>
+<li>Status member customer</li>
+</ul>
+<p>Validasi ini membantu memastikan transaksi tercatat secara akurat sejak awal.</p>
+<h4>5.3 Distribusi ke Station Produksi</h4>
+<p>Sistem kemudian mengarahkan item pesanan ke station yang sesuai:</p>
+<ul>
+<li>Iced Latte ke <code>Bar</code></li>
+<li>Croissant ke <code>Bakery Station</code></li>
+<li>Pasta Carbonara ke <code>Hot Kitchen</code></li>
+</ul>
+<p>Dengan mekanisme ini, setiap bagian hanya menerima item yang memang menjadi tanggung jawabnya.</p>
+<h4>5.4 Pembayaran Tercatat</h4>
+<p>Pembayaran dapat dilakukan sebelum atau sesudah produksi, sesuai model operasional outlet. Sistem mencatat:</p>
+<ul>
+<li>Metode pembayaran</li>
+<li>Nilai transaksi</li>
+<li>Waktu pembayaran</li>
+<li>Status pembayaran</li>
+</ul>
+<p>Semua data transaksi langsung terintegrasi ke laporan penjualan.</p>
+<h4>5.5 Pengurangan Stok Otomatis</h4>
+<p>Saat order terkonfirmasi atau dibayar, sistem dapat mengurangi stok berdasarkan recipe atau bill of material.</p>
+<p>Contoh:</p>
+<ul>
+<li>1 Iced Latte mengurangi espresso shot, susu, es batu, dan cup.</li>
+<li>1 Croissant mengurangi stok produk bakery.</li>
+<li>1 Pasta Carbonara mengurangi pasta, sauce, protein, dan garnish terkait.</li>
+</ul>
+<p>Pendekatan ini membuat inventory lebih akurat dan memudahkan kontrol bahan baku.</p>
+<h4>5.6 Monitoring Status Order</h4>
+<p>Status pesanan dapat dipantau secara real-time, misalnya:</p>
+<ul>
+<li><code>Pending</code></li>
+<li><code>Confirmed</code></li>
+<li><code>In Progress</code></li>
+<li><code>Ready</code></li>
+<li><code>Served</code></li>
+<li><code>Completed</code></li>
+</ul>
+<p>Hal ini membantu tim frontliner, kitchen, dan manajemen bekerja berdasarkan status yang sama.</p>
+<h4>5.7 Data Masuk ke Dashboard</h4>
+<p>Setelah transaksi selesai, sistem memperbarui dashboard operasional dan manajerial, antara lain:</p>
+<ul>
+<li>Total transaksi</li>
+<li>Omzet harian</li>
+<li>Menu terlaris</li>
+<li>Waktu tunggu layanan</li>
+<li>Performa per channel</li>
+<li>Performa per outlet</li>
+<li>Konsumsi bahan baku</li>
+</ul>
+<h2>6. Modul Utama Dalam Solusi ESB F&amp;B</h2>
+<h3>6.1 Point of Sale</h3>
+<p>Fungsi utama:</p>
+<ul>
+<li>Input order</li>
+<li>Split bill</li>
+<li>Void dan refund</li>
+<li>Multi-payment</li>
+<li>Cetak struk</li>
+</ul>
+<h3>6.2 Order Management</h3>
+<p>Fungsi utama:</p>
+<ul>
+<li>Konsolidasi order dari dine-in, takeaway, QR order, dan delivery platform</li>
+<li>Pengelolaan status order</li>
+<li>Routing order ke kitchen atau bar</li>
+<li>Monitoring antrean operasional</li>
+</ul>
+<h3>6.3 Kitchen / Production Management</h3>
+<p>Fungsi utama:</p>
+<ul>
+<li>Menampilkan item yang harus diproduksi</li>
+<li>Mengatur prioritas pesanan</li>
+<li>Memantau SLA atau waktu layanan</li>
+<li>Mengurangi miskomunikasi antara frontliner dan dapur</li>
+</ul>
+<h3>6.4 Inventory Management</h3>
+<p>Fungsi utama:</p>
+<ul>
+<li>Pengurangan stok otomatis</li>
+<li>Stok opname</li>
+<li>Transfer stok antar outlet</li>
+<li>Monitoring bahan baku kritis</li>
+<li>Kontrol food cost</li>
+</ul>
+<h3>6.5 CRM dan Loyalty</h3>
+<p>Fungsi utama:</p>
+<ul>
+<li>Database customer</li>
+<li>Membership</li>
+<li>Point system</li>
+<li>Voucher dan promo</li>
+<li>Histori transaksi customer</li>
+</ul>
+<h3>6.6 Reporting dan Dashboard</h3>
+<p>Fungsi utama:</p>
+<ul>
+<li>Laporan penjualan real-time</li>
+<li>Analitik per outlet</li>
+<li>Analitik per produk</li>
+<li>Analitik per channel</li>
+<li>Insight untuk keputusan bisnis</li>
+</ul>
+<h2>7. Manfaat Bisnis Bagi Customer</h2>
+<p>Implementasi ESB dapat memberikan manfaat nyata bagi bisnis F&amp;B, di antaranya:</p>
+<ul>
+<li>Operasional lebih cepat dan terstruktur.</li>
+<li>Risiko salah input order menurun.</li>
+<li>Keterlambatan produksi lebih mudah dipantau.</li>
+<li>Stok bahan baku lebih terkendali.</li>
+<li>Data bisnis lebih akurat dan tersedia real-time.</li>
+<li>Manajemen multi-outlet menjadi lebih efisien.</li>
+<li>Owner dapat mengambil keputusan berdasarkan data, bukan asumsi.</li>
+</ul>
+<p>Secara bisnis, manfaat ini berkontribusi terhadap peningkatan kualitas layanan, efisiensi biaya operasional, dan kesiapan ekspansi.</p>
+<h2>8. Nilai Tambah Dibanding POS Biasa</h2>
+<p>POS biasa umumnya berfokus pada transaksi kasir. Sementara itu, ESB untuk F&amp;B memiliki cakupan yang lebih luas karena menghubungkan seluruh proses operasional bisnis.</p>
+<p>Perbandingan sederhananya sebagai berikut:</p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>POS Biasa</th>
+<th>ESB untuk F&amp;B</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Input transaksi</td>
+<td>Ya</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Multi-channel order</td>
+<td>Terbatas</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Routing ke kitchen/bar</td>
+<td>Terbatas</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Monitoring status order</td>
+<td>Terbatas</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Pengurangan stok otomatis</td>
+<td>Tergantung sistem</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Dashboard operasional</td>
+<td>Terbatas</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Multi-outlet control</td>
+<td>Terbatas</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>CRM dan loyalty</td>
+<td>Tergantung sistem</td>
+<td>Ya</td>
+</tr>
+</tbody></table>
+<p>Dengan demikian, ESB lebih tepat diposisikan sebagai platform operasional terintegrasi, bukan sekadar sistem kasir.</p>
+<h2>9. Target Segmentasi Customer</h2>
+<p>Solusi ini sangat relevan untuk:</p>
+<ul>
+<li>Coffee shop dengan volume order menengah hingga tinggi</li>
+<li>Restoran full-service</li>
+<li>Quick service restaurant</li>
+<li>Cloud kitchen</li>
+<li>Brand F&amp;B dengan lebih dari satu outlet</li>
+<li>Bisnis F&amp;B yang sudah menjual melalui berbagai channel online dan offline</li>
+</ul>
+<h2>10. Gambaran Scope Implementasi</h2>
+<p>Scope implementasi dapat disesuaikan dengan kebutuhan customer, namun secara umum mencakup:</p>
+<h3>Fase 1: Assessment</h3>
+<ul>
+<li>Mapping proses bisnis saat ini</li>
+<li>Identifikasi pain point operasional</li>
+<li>Identifikasi channel penjualan yang digunakan</li>
+<li>Analisis kebutuhan integrasi</li>
+</ul>
+<h3>Fase 2: Setup Sistem</h3>
+<ul>
+<li>Konfigurasi master data menu</li>
+<li>Konfigurasi harga, pajak, dan promo</li>
+<li>Konfigurasi outlet dan station produksi</li>
+<li>Setup recipe dan inventory mapping</li>
+</ul>
+<h3>Fase 3: Integrasi dan Uji Coba</h3>
+<ul>
+<li>Integrasi dengan perangkat POS</li>
+<li>Integrasi dengan payment gateway atau QRIS</li>
+<li>Integrasi dengan platform delivery bila dibutuhkan</li>
+<li>User acceptance test</li>
+</ul>
+<h3>Fase 4: Training dan Go-Live</h3>
+<ul>
+<li>Training staff operasional</li>
+<li>Pendampingan implementasi awal</li>
+<li>Monitoring performa pasca go-live</li>
+</ul>
+<h2>11. Risiko Jika Operasional Tidak Terintegrasi</h2>
+<p>Tanpa sistem yang terintegrasi, bisnis F&amp;B berpotensi menghadapi:</p>
+<ul>
+<li>Kehilangan visibilitas terhadap performa operasional</li>
+<li>Tingginya kesalahan input dan miskomunikasi</li>
+<li>Selisih stok yang berulang</li>
+<li>Sulitnya mengontrol kualitas layanan antar outlet</li>
+<li>Lambatnya proses konsolidasi laporan manajemen</li>
+</ul>
+<p>Risiko-risiko ini umumnya semakin besar seiring pertumbuhan jumlah transaksi dan outlet.</p>
+<h2>12. Kesimpulan</h2>
+<p>ESB untuk F&amp;B merupakan solusi yang dirancang untuk menyatukan proses penjualan, produksi, inventory, pembayaran, dan pelaporan ke dalam satu sistem terintegrasi. Solusi ini membantu bisnis F&amp;B meningkatkan efisiensi operasional, menjaga akurasi data, dan memperkuat kontrol manajemen secara menyeluruh.</p>
+<p>Bagi customer yang sedang bertumbuh, memiliki banyak channel penjualan, atau mulai mengelola beberapa outlet, implementasi ESB dapat menjadi fondasi penting untuk mendukung skala bisnis yang lebih besar dan lebih terukur.</p>
+<h2>13. Opsi Penyesuaian untuk Presentasi Customer</h2>
+<p>Dokumen ini dapat dengan mudah disesuaikan lebih lanjut menjadi:</p>
+<ul>
+<li>Versi formal dengan branding perusahaan</li>
+<li>Versi proposal penawaran</li>
+<li>Versi slide presentasi</li>
+<li>Versi one-page executive summary</li>
+</ul>
+<h2>14. Catatan Kustomisasi</h2>
+<p>Silakan sesuaikan beberapa elemen berikut sebelum dipresentasikan:</p>
+<ul>
+<li>Nama perusahaan atau brand</li>
+<li>Nama customer</li>
+<li>Jumlah outlet customer</li>
+<li>Channel penjualan yang digunakan customer</li>
+<li>Pain point spesifik customer</li>
+<li>Scope implementasi yang ditawarkan</li>
+<li>Timeline dan estimasi biaya jika diperlukan</li>
+</ul>
+
+
+    </main>
+  </body>
+</html>

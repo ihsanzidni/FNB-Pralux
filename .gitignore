@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+target/
+.idea/
+.vscode/
+*.log
+.env
+.env.local
+.env.*.local
+production/apps/customer-web/node_modules/
+production/apps/customer-web/.next/

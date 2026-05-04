@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pralux Table Ordering</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-kicker">Pralux Guest Ordering</span>
+          <div>
+            <h1>Menu sampai bayar QR, semua dari meja customer.</h1>
+            <p>
+              Customer cukup pilih menu, review pesanan, lalu bayar lewat QR tanpa
+              perlu panggil kasir.
+            </p>
+          </div>
+        </div>
+        <div class="table-card">
+          <span class="micro-label">Order context</span>
+          <strong id="order-context"></strong>
+          <span id="service-context" class="table-copy"></span>
+        </div>
+      </header>
+
+      <main class="page-stack">
+        <section class="hero panel">
+          <div class="hero-copy">
+            <span class="eyebrow">Customer point of view</span>
+            <h2 id="hero-title"></h2>
+            <p id="hero-copy"></p>
+            <div class="hero-meta">
+              <article class="hero-meta-card">
+                <span class="meta-label">Estimasi siap</span>
+                <strong id="eta-value"></strong>
+              </article>
+              <article class="hero-meta-card">
+                <span class="meta-label">Status pesanan</span>
+                <strong id="status-value"></strong>
+              </article>
+              <article class="hero-meta-card">
+                <span class="meta-label">Metode bayar</span>
+                <strong>QRIS</strong>
+              </article>
+            </div>
+          </div>
+          <div class="hero-metrics" id="hero-metrics"></div>
+        </section>
+
+        <section class="panel step-panel">
+          <div class="panel-header">
+            <div>
+              <span class="panel-kicker">Journey pemesanan</span>
+              <h3>Alur customer</h3>
+            </div>
+          </div>
+          <div class="stepper" id="stepper"></div>
+        </section>
+
+        <section class="ordering-layout">
+          <section class="panel menu-panel">
+            <div class="panel-header">
+              <div>
+                <span class="panel-kicker">Digital menu</span>
+                <h3>Pilih menu favorit</h3>
+              </div>
+            </div>
+            <div class="menu-toolbar">
+              <div>
+                <span class="micro-label">Kategori</span>
+                <div class="chip-group" id="category-switcher"></div>
+              </div>
+              <div class="menu-note">
+                <strong>Table self-order</strong>
+                <span>Customer bisa langsung order dari meja tanpa antre.</span>
+              </div>
+            </div>
+            <div class="menu-grid" id="menu-grid"></div>
+          </section>
+
+          <aside class="panel checkout-panel">
+            <div class="panel-header">
+              <div>
+                <span class="panel-kicker">Checkout</span>
+                <h3 id="checkout-title"></h3>
+              </div>
+            </div>
+            <div id="checkout-stage"></div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
